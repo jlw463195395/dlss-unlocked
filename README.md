@@ -131,3 +131,9 @@ Capcom's RE Engine enforces strict memory and swapchain integrity checks:
 - **Disclaimer of Warranty:** This project is provided "as is", without warranty of any kind, express or implied. Use at your own risk.
 
 For the full legal statement, license disclosures, and terms, please review [DISCLAIMER](Licenses/DISCLAIMER.txt).
+
+## 简体中文 / Chinese
+
+中文说明、中文配置注释和一键安装脚本见 [zh-CN/README.zh-CN.md](zh-CN/README.zh-CN.md)。
+
+用法：powershell -ExecutionPolicy Bypass -File .\zh-CN\install-zh.ps1 -GameDir "<游戏 exe 所在目录>"
